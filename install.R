@@ -1,5 +1,15 @@
-install.packages("tidyverse")
-install.packages("rmarkdown")
-install.packages("httr")
-install.packages("shinydashboard")
-install.packages("leaflet")
+packages <-
+  c(
+    "readxl",
+    "tidyverse",
+    "magrittr",
+    "writexl",
+    "stringr",
+    "forecast",
+    "car",
+    "PMCMRplus",
+    "emmeans", 
+    "DescTools"
+  )
+
+install.packages(packages)
